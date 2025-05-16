@@ -15,6 +15,7 @@
 <p align="center">
     <!-- <a href="https://github.com/suhang99/EventOCC"><strong>Code</strong></a> | -->
     <a href="https://arxiv.org/pdf/2412.00816"><strong>arXiv</strong></a> |
+    <a href="https://drive.google.com/file/d/1c6FwpqJ7fbjRg8Rt6Y5nzU37gASmcBCO/view?usp=drive_link"><strong>Poster</strong></a> |
     <a href="https://drive.google.com/file/d/1BW0kNI5JXVr535Ei5K5R-rVW_kXT2v6q/view?usp=sharing"><strong>Video</strong></a> | 
     <a href="https://drive.google.com/file/d/1AN-MyGDBzKnodQiOJwfY-3UyuNw-aiyB/view?usp=sharing"><strong>Test Data</strong></a>
 </p>
